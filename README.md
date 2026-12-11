@@ -4,6 +4,10 @@ A modern calculator application built with **React**, **TypeScript**, and **Vite
 
 The application was designed as a practical example of building an interactive user interface with React components, state management, and SASS styling.
 
+## Live Demo
+
+[View the application online](https://react-calculator-molej.vercel.app/)
+
 ## Features
 
 ### Basic Arithmetic Operations
