@@ -1,54 +1,113 @@
-# React + TypeScript + Vite
+# React Calculator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern calculator application built with **React**, **TypeScript**, and **Vite**. The project provides a clean, responsive calculator interface, support for basic arithmetic operations, and the ability to perform calculations using either the on-screen buttons or a physical keyboard.
 
-Currently, two official plugins are available:
+The application was designed as a practical example of building an interactive user interface with React components, state management, and SASS styling.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## Expanding the ESLint configuration
+### Basic Arithmetic Operations
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- Addition.
+- Subtraction.
+- Multiplication.
+- Division.
+- Decimal number input.
+- Switching a number to its opposite value using the `+/-` button.
+- Displaying the current result and previous operation.
 
-```js
-export default tseslint.config({
-  extends: [
-    // Remove ...tseslint.configs.recommended and replace with this
-    ...tseslint.configs.recommendedTypeChecked,
-    // Alternatively, use this for stricter rules
-    ...tseslint.configs.strictTypeChecked,
-    // Optionally, add this for stylistic rules
-    ...tseslint.configs.stylisticTypeChecked,
-  ],
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
+### Keyboard and Buttons
+
+- All main buttons can be activated by clicking.
+- Numeric keys and the `+`, `-`, `*`, `/`, and `.` characters can be entered using a physical keyboard.
+- The `Enter` key calculates the result, just like the `=` button.
+- The `c` key clears the current input and resets the calculator.
+
+### Interactive Interface
+
+- Clear preview of the current operation.
+- Particle effect animation when a button is clicked.
+- Flexible, centered layout that adapts to the screen height and width.
+- Custom Trueno font.
+- An `Error` message for invalid operations, such as division by zero.
+
+## Technologies
+
+The project was developed using:
+
+- React 19
+- TypeScript
+- Vite
+- SASS
+- ESLint
+- Trueno font
+
+## Getting Started
+
+### Requirements
+
+- Node.js
+- npm
+
+### Installation
+
+```bash
+npm install
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### Development Mode
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default tseslint.config({
-  plugins: {
-    // Add the react-x and react-dom plugins
-    'react-x': reactX,
-    'react-dom': reactDom,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended typescript rules
-    ...reactX.configs['recommended-typescript'].rules,
-    ...reactDom.configs.recommended.rules,
-  },
-})
+```bash
+npm run dev
 ```
+
+After startup, open the address displayed by Vite, usually `http://localhost:5173`.
+
+### Production Build
+
+```bash
+npm run build
+```
+
+The production-ready application will be generated in the `dist` directory.
+
+### Preview the Production Build
+
+```bash
+npm run preview
+```
+
+### Run the Linter
+
+```bash
+npm run lint
+```
+
+## Project Structure
+
+- `src/Calculator.tsx` - Main calculator logic, button handling, and keyboard event handling.
+- `src/main.tsx` - React application entry point.
+- `src/styles/main.sass` - Calculator appearance, responsiveness, and animations.
+- `src/assets/fonts/` - Font resources used by the interface.
+- `public/` - Public files available directly through the application.
+- `vite.config.ts` - Vite configuration and React integration.
+- `package.json` - Project dependencies and npm scripts.
+
+## Project Goals
+
+This project was created for educational purposes and as part of a portfolio. The main focus is:
+
+- A clear and responsive user interface.
+- Simple, modular React component logic.
+- State management for input values.
+- Supporting interactions through both a mouse and keyboard.
+- Using TypeScript to improve code safety and readability.
+- Combining modern frontend tools with the core experience of a calculator.
+
+## License
+
+This project was created for educational and presentation purposes.
+
+## Resource Credits
+
+The interface uses the Trueno font, distributed under the SIL Open Font License (OFL).

@@ -1,4 +1,4 @@
-import { ReactElement, useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 const keypadSymbols = [
   "/",
@@ -155,7 +155,7 @@ export const Calculator = () => {
           >
             {(symbol != "+/-" ? symbol.replace("/", "÷") : symbol).replace(
               "*",
-              "x"
+              "x",
             )}
           </button>
         ))}
