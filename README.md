@@ -17,6 +17,7 @@ The application was designed as a practical example of building an interactive u
 - Multiplication.
 - Division.
 - Decimal number input.
+- Percentage calculation.
 - Switching a number to its opposite value using the `+/-` button.
 - Displaying the current result and previous operation.
 

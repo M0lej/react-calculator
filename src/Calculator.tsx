@@ -95,7 +95,25 @@ export const Calculator = () => {
     //handle special buttons
     switch (keyValue) {
       case "%":
-        return;
+        if (isNumeric(current)) {
+          const value = Number(current);
+          const base = parseFloat(preview);
+          const operator = preview.trim().match(/[+*/-]\s*$/)?.[0].trim();
+          const isAddOrSubtract =
+            operator === "+" || operator === "-";
+          const percentage =
+            preview !== "" &&
+            !Number.isNaN(base) &&
+            isAddOrSubtract
+              ? (base * value) / 100
+              : value / 100;
+
+          mathOperations.current = {
+            preview,
+            current: String(percentage),
+          };
+        }
+        break;
       case "+/-":
         mathOperations.current = {
           preview,
